@@ -1,0 +1,42 @@
+# Model weights and checkpoints
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+outputs/
+models/
+runs/
+
+# Data
+data/
+*.csv
+*.parquet
+*.arrow
+
+# Hugging Face / experiment caches
+.cache/
+wandb/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# OS / editors
+.DS_Store
+._*
+.idea/
+.vscode/
