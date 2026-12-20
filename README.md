@@ -1,6 +1,6 @@
 # DistilBERT vs TF-IDF + Logistic Regression: AG News Text Classification
 
-> ## 🚧 Work in progress
+> ## Work in progress
 > This project is still being built. The code, experiments and results are not finished yet, and this README will be updated as work progresses.
 
 ## Overview
